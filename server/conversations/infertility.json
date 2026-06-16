@@ -1,0 +1,24 @@
+{
+  "intent": "infertility",
+  "label": "Infertility Treatment",
+  "keywords": ["infertility", "fertility", "infertile", "ivf", "iui", "conceive", "trying to conceive", "can't get pregnant", "unable to conceive", "fertility treatment", "test tube baby"],
+  "greeting": "I understand this can be a sensitive and emotional journey. At Gyne Clinique, Dr. Sarita Malik provides compassionate, advanced fertility care. You're not alone — many women have found hope and success here. Let me share some information that may help.",
+  "followUps": [
+    {
+      "key": "treatments",
+      "keywords": ["ivf", "iui", "treatment", "option", "procedure", "method", "available"],
+      "response": "We offer a range of fertility treatments including ovulation induction, IUI (Intrauterine Insemination), and IVF (In Vitro Fertilization). The right approach depends on your specific situation. Dr. Sarita Malik starts with a thorough evaluation to understand the underlying cause and then recommends the most suitable treatment path for you."
+    },
+    {
+      "key": "process",
+      "keywords": ["process", "how does it work", "steps", "procedure", "what happens", "consultation"],
+      "response": "The fertility journey begins with a comprehensive consultation where Dr. Sarita Malik reviews your medical history, performs necessary tests, and discusses your goals. Based on the findings, a personalized treatment plan is created — whether that's lifestyle changes, medication, IUI, or IVF. The team supports you emotionally and medically throughout."
+    },
+    {
+      "key": "success",
+      "keywords": ["success", "success rate", "chance", "probability", "how effective", "results", "outcome"],
+      "response": "Success rates vary based on factors like age, the cause of infertility, and overall health. At Gyne Clinique, Dr. Sarita Malik's personalized approach and modern treatment protocols have helped many couples achieve their dream of parenthood. A consultation will give you a clearer picture of what to expect for your unique situation."
+    }
+  ],
+  "closing": "Please remember — you don't have to navigate this alone. Dr. Sarita Malik (4.9⭐) is here with empathy and expertise. A conversation can be the first step toward hope."
+}

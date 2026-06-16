@@ -1,0 +1,24 @@
+{
+  "intent": "pcos",
+  "label": "PCOS Treatment",
+  "keywords": ["pcos", "pcod", "period", "irregular", "acne", "hair growth", "cyst", "ovary", "hormonal imbalance", "weight gain"],
+  "greeting": "I understand you're asking about PCOS. At Gyne Clinique, Dr. Sarita Malik has helped many women manage PCOS effectively. PCOS is a common hormonal condition that affects women of reproductive age, and with the right care, it can be managed well.",
+  "followUps": [
+    {
+      "key": "symptoms",
+      "keywords": ["symptom", "sign", "indication", "feel", "what are", "how do i know"],
+      "response": "Common PCOS symptoms include irregular periods, excess facial or body hair (hirsutism), acne, weight gain, thinning hair on the scalp, and difficulty getting pregnant. If you're experiencing any of these, Dr. Sarita Malik would be happy to assess your condition with a thorough evaluation."
+    },
+    {
+      "key": "treatment",
+      "keywords": ["treatment", "cure", "therapy", "help", "manage", "medicine", "diet"],
+      "response": "PCOS treatment is tailored to your specific needs. It may include lifestyle modifications (diet & exercise), medications to regulate periods and manage symptoms, and if needed, fertility treatments. Dr. Sarita Malik takes a holistic approach — addressing both your symptoms and long-term health."
+    },
+    {
+      "key": "cost",
+      "keywords": ["cost", "price", "fee", "charges", "expensive", "afford", "consultation fee"],
+      "response": "Consultation fees at Gyne Clinique are very reasonable. A first consultation starts at just ₹500. Dr. Sarita Malik believes in accessible, compassionate care for every woman. Additional costs depend on any tests or treatments recommended."
+    }
+  ],
+  "closing": "PCOS is very manageable with the right guidance. Dr. Sarita Malik has a 4.9⭐ rating from her patients and would love to help you on your health journey."
+}

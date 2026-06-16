@@ -1,0 +1,24 @@
+{
+  "intent": "menopause",
+  "label": "Menopause Support",
+  "keywords": ["menopause", "perimenopause", "hot flash", "night sweat", "mood swing", "hormone", "estrogen", "period stopping", "menopausal", "postmenopause"],
+  "greeting": "Menopause is a natural phase of life, but the symptoms can be challenging. At Gyne Clinique, Dr. Sarita Malik provides comprehensive menopause support to help you feel your best during this transition. You don't have to just 'live with' uncomfortable symptoms.",
+  "followUps": [
+    {
+      "key": "symptoms",
+      "keywords": ["symptom", "sign", "hot flash", "night sweat", "mood", "sleep", "weight", "dryness", "symptom"],
+      "response": "Common menopause symptoms include hot flashes, night sweats, mood changes, sleep disturbances, vaginal dryness, decreased libido, and weight changes. The intensity varies from woman to woman. The good news is that many of these can be managed effectively with the right support from Dr. Sarita Malik."
+    },
+    {
+      "key": "management",
+      "keywords": ["management", "cope", "deal", "help", "treatment", "therapy", "relief", "natural", "lifestyle"],
+      "response": "Management options include lifestyle adjustments (cool clothing, stress reduction, regular exercise), dietary changes (calcium-rich foods, limiting caffeine), and medical treatments when needed. Dr. Sarita Malik creates a personalized plan that addresses your specific symptoms and health needs."
+    },
+    {
+      "key": "hormonal_therapy",
+      "keywords": ["hrt", "hormone", "hormonal therapy", "replacement", "estrogen", "progesterone", "bioidentical"],
+      "response": "Hormone Replacement Therapy (HRT) can be very effective for managing moderate to severe menopause symptoms. Dr. Sarita Malik carefully evaluates your health history to determine if HRT is right for you — considering benefits, risks, and the most appropriate type and dosage. There are also non-hormonal options available."
+    }
+  ],
+  "closing": "You deserve to feel comfortable and confident during every stage of life. Dr. Sarita Malik (4.9⭐) offers compassionate, expert menopause care at Gyne Clinique."
+}

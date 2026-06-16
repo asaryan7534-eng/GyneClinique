@@ -1,0 +1,19 @@
+{
+  "intent": "booking",
+  "label": "Book Appointment",
+  "keywords": ["book", "appointment", "schedule", "consult", "visit", "meet", "see doctor", "fix appointment", "slot", "timing", "hours", "open", "closed", "clinic hours", "time"],
+  "greeting": "I'd be happy to help you book an appointment at Gyne Clinique! Dr. Sarita Malik would love to see you.",
+  "followUps": [
+    {
+      "key": "how_to_book",
+      "keywords": ["how", "way", "method", "online", "call", "whatsapp", "direct"],
+      "response": "Booking is easy! You can call us directly at 088377 32014 to speak with our team and schedule a convenient time. We also welcome walk-ins during clinic hours if you're in the area."
+    },
+    {
+      "key": "hours",
+      "keywords": ["hours", "timing", "open", "close", "when", "available", "day", "late", "evening", "weekend"],
+      "response": "Gyne Clinique is open till 8 PM, making it convenient for you to visit after work or in the evening. We recommend calling ahead at 088377 32014 to confirm your preferred slot."
+    }
+  ],
+  "closing": "Your health matters, and we're here to make it easy for you to get the care you deserve. Give us a call at 088377 32014 to book your appointment today!"
+}

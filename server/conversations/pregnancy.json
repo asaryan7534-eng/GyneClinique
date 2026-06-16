@@ -1,0 +1,24 @@
+{
+  "intent": "pregnancy",
+  "label": "Pregnancy Care",
+  "keywords": ["pregnancy", "pregnant", "antenatal", "prenatal", "gestation", "baby", "conceive", "expecting", "trimester", "delivery", "normal delivery", "c-section"],
+  "greeting": "Congratulations! Pregnancy is such a beautiful journey, and we're here to support you every step of the way. Dr. Sarita Malik provides comprehensive pregnancy care at Gyne Clinique in Mohali.",
+  "followUps": [
+    {
+      "key": "checkup_schedule",
+      "keywords": ["checkup", "schedule", "visit", "appointment", "how often", "month", "week", "scan", "ultrasound"],
+      "response": "Typically, we recommend monthly checkups for the first 28 weeks, then every 2 weeks until 36 weeks, and weekly thereafter until delivery. Each visit includes monitoring your health and your baby's growth, along with necessary scans and tests. Dr. Sarita Malik will personally guide you through every stage."
+    },
+    {
+      "key": "when_to_visit",
+      "keywords": ["when", "first visit", "early", "initial", "first appointment", "soon", "just found"],
+      "response": "We recommend booking your first prenatal appointment as soon as you confirm your pregnancy — ideally within the first 8-10 weeks. Early care ensures both you and your baby get the best start. You can book directly by calling us at 088377 32014."
+    },
+    {
+      "key": "care",
+      "keywords": ["diet", "nutrition", "exercise", "food", "eat", "avoid", "safe", "vitamin", "supplement"],
+      "response": "During pregnancy, a balanced diet rich in fruits, vegetables, protein, and folic acid is essential. Staying hydrated, light exercise like walking, and adequate rest are all beneficial. Dr. Sarita Malik provides personalized diet and lifestyle guidance based on your health profile."
+    }
+  ],
+  "closing": "Your health and your baby's well-being are our top priorities. Dr. Sarita Malik (4.9⭐) provides warm, expert care throughout your pregnancy journey."
+}

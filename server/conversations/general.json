@@ -1,0 +1,24 @@
+{
+  "intent": "general",
+  "label": "General Information",
+  "keywords": ["hello", "hi", "hey", "namaste", "help", "info", "information", "about", "doctor", "dr", "sarita", "malik", "clinic", "address", "location", "sector", "mohali", "near", "chandigarh", "panchkula", "rating", "experience", "service", "contact"],
+  "greeting": "Namaste! Welcome to Gyne Clinique — your trusted women's health clinic in Mohali. I'm here to help with any questions about our services, the clinic, or booking an appointment.",
+  "followUps": [
+    {
+      "key": "doctor_info",
+      "keywords": ["doctor", "dr", "sarita", "malik", "experience", "qualification", "background", "specialist"],
+      "response": "Dr. Sarita Malik is a highly experienced gynecologist with a 4.9⭐ patient rating. She specializes in PCOS management, pregnancy care, infertility treatment, hormonal health, and menopause support. Her approach is warm, empathetic, and focused on every woman's unique needs."
+    },
+    {
+      "key": "location",
+      "keywords": ["address", "location", "sector", "mohali", "near", "clinic", "where", "reach", "come", "map", "landmark"],
+      "response": "Gyne Clinique is located in Sector 80, Mohali — easily accessible from Chandigarh and Panchkula. We're conveniently situated for women across the Tricity area. You can call us at 088377 32014 for exact directions."
+    },
+    {
+      "key": "services",
+      "keywords": ["service", "offer", "provide", "treatment", "specialize", "pcos", "pregnancy", "infertility", "menopause", "hormonal"],
+      "response": "We offer a comprehensive range of gynecology services including PCOS treatment, pregnancy management, infertility treatments (IVF, IUI), hormonal health management, and menopause support. Whatever your women's health concern, Dr. Sarita Malik provides expert, compassionate care."
+    }
+  ],
+  "closing": "Is there anything specific you'd like to know more about? I'm here to help! Or feel free to call us at 088377 32014 to speak with the team directly."
+}
