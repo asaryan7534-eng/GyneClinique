@@ -49,5 +49,9 @@ Optional: configure API base URL via `data-api-base`:
 - **Services**: PCOS, Pregnancy Care, Infertility Treatment, Menopause Support, Hormonal Health
 
 ## Demo
-
+git clone https://github.com/asaryan7534-eng/GyneClinique.git
+cd GyneClinique
+npm install
+npm start
+# Opens at http://localhost:3000
 Open `http://localhost:3000/` in your browser and click the chat bubble at the bottom-right corner.
